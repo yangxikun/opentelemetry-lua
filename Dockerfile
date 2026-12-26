@@ -3,7 +3,7 @@ FROM openresty/openresty:1.31-alpine-fat
 RUN apk add --no-cache gcc
 RUN apk add --no-cache yaml-dev libffi-dev
 RUN luarocks install lua-resty-http 0.16.1-0
-RUN luarocks install lua-protobuf 0.5.2
+RUN luarocks install lua-protobuf 0.5.3
 RUN luarocks install net-url 1.1-1
 RUN luarocks install busted 2.0.0-1
 RUN luarocks --server=http://rocks.moonscript.org install lyaml
