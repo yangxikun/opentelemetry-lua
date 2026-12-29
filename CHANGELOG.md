@@ -4,6 +4,7 @@ title: Changelog
 
 ## Table of Contents
 
+- [0.2-7](#0.2-7)
 - [0.2-6](#0.2-6)
 - [0.2-5](#0.2-5)
 - [0.2-4](#0.2-4)
@@ -16,6 +17,18 @@ title: Changelog
 - [0.1-1](#0.1-1)
 - [0.1-0](#0.1-0)
 
+
+## 0.2-7
+
+### Change
+
+- feature: exporter support custom URI, `/v1/traces` is only appended when the address has no path yangxikun/opentelemetry-lua#101
+- improve: bump lua-protobuf to 0.5.3 yangxikun/opentelemetry-lua#109
+
+### Bugfix
+
+- export spans asynchronously during worker shutdown yangxikun/opentelemetry-lua#108
+- accept at signs in tracestate keys
 
 ## 0.2-6
 
